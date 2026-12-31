@@ -36,12 +36,18 @@ footer{border-top:1px solid var(--line);background:var(--paper)}
 .foot-in{max-width:880px;margin:0 auto;padding:24px;font-size:.9rem;color:var(--muted);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .lede{font-size:1.15rem;color:#33404d}
 @media(max-width:640px){main{padding:36px 18px 56px}table{font-size:.82rem}th,td{padding:8px}}
+.tech-card{display:block;margin:28px 0;padding:22px 24px;background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--teal);text-decoration:none;color:var(--ink)}
+.tech-card:hover{border-color:var(--teal)}
+.tech-card .tc-eyebrow{display:block;color:var(--teal);font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.tech-card .tc-title{display:block;font-family:"Fraunces",Georgia,serif;font-size:1.35rem;font-weight:700;line-height:1.2;margin-bottom:8px}
+.tech-card .tc-desc{display:block;color:var(--muted);font-size:.95rem}
+.tech-card .tc-more{display:block;margin-top:12px;color:var(--amber);font-weight:800;font-size:.92rem}
 </style>
 </head>
 <body>
 <header class="topbar"><div class="topbar-in">
 <a class="brand" href="../">TM <span>Tech</span></a>
-<nav class="lang"><a href="./" aria-current="page">English</a><a href="hu.html">Magyar</a></nav>
+<nav class="lang"><a href="jungle-island.en.html">Jungle Island tech notes</a><a href="./" aria-current="page">English</a><a href="hu.html">Magyar</a></nav>
 </div></header>
 <main>
 <p class="eyebrow">Projects / Film guide</p>
@@ -178,6 +184,7 @@ footer{border-top:1px solid var(--line);background:var(--paper)}
 <li>Rain, spray, wet leaves</li>
 <li>A drone camera flying through the jungle, flocks of birds</li>
 </ul>
+<a class="tech-card" href="jungle-island.en.html"><span class="tc-eyebrow">Technical description</span><span class="tc-title">Jungle Island — what we built, and why</span><span class="tc-desc">The full technical write-up: real Gran Canaria terrain, three generations of vegetation, volumetrics and god rays, CC0 textures, colour management, and the render-time lessons — with images, tables and a glossary.</span><span class="tc-more">Read the technical description →</span></a>
 <p><strong>Working method:</strong> at least <strong>10 improvement rounds</strong>, an image for Tamas after every 2 rounds, every version kept. We shape it together until it becomes a real, complex rainforest.</p>
 <h3>Toward photorealism</h3>
 <p>The pipeline is already filmic (Cycles/Unreal, PBR materials, fog, depth of field, colour grading). The next level is geometry: scanned trees and plants, more detailed models, denser vegetation — per the beach-surf lesson, <em>much, much denser</em>.</p>

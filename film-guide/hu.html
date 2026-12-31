@@ -36,12 +36,18 @@ footer{border-top:1px solid var(--line);background:var(--paper)}
 .foot-in{max-width:880px;margin:0 auto;padding:24px;font-size:.9rem;color:var(--muted);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .lede{font-size:1.15rem;color:#33404d}
 @media(max-width:640px){main{padding:36px 18px 56px}table{font-size:.82rem}th,td{padding:8px}}
+.tech-card{display:block;margin:28px 0;padding:22px 24px;background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--teal);text-decoration:none;color:var(--ink)}
+.tech-card:hover{border-color:var(--teal)}
+.tech-card .tc-eyebrow{display:block;color:var(--teal);font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.tech-card .tc-title{display:block;font-family:"Fraunces",Georgia,serif;font-size:1.35rem;font-weight:700;line-height:1.2;margin-bottom:8px}
+.tech-card .tc-desc{display:block;color:var(--muted);font-size:.95rem}
+.tech-card .tc-more{display:block;margin-top:12px;color:var(--amber);font-weight:800;font-size:.92rem}
 </style>
 </head>
 <body>
 <header class="topbar"><div class="topbar-in">
 <a class="brand" href="../">TM <span>Tech</span></a>
-<nav class="lang"><a href="./">English</a><a href="hu.html" aria-current="page">Magyar</a></nav>
+<nav class="lang"><a href="jungle-island.html">Jungle Island technikai leírás</a><a href="./">English</a><a href="hu.html" aria-current="page">Magyar</a></nav>
 </div></header>
 <main>
 <p class="eyebrow">Projektek / Film guide</p>
@@ -178,6 +184,7 @@ footer{border-top:1px solid var(--line);background:var(--paper)}
 <li>Eső, permet, nedves levelek</li>
 <li>Drónkamera repülése a dzsungelben, madárrajok</li>
 </ul>
+<a class="tech-card" href="jungle-island.html"><span class="tc-eyebrow">Technikai leírás</span><span class="tc-title">Jungle Island — mit építettünk, és miért</span><span class="tc-desc">A teljes technikai leírás: valódi Gran Canaria terep, a növényzet három generációja, volumetria és fénypászmák, CC0 textúrák, színkezelés és a renderidő tanulságai — képekkel, táblázatokkal és fogalomtárral.</span><span class="tc-more">Olvasd el a technikai leírást →</span></a>
 <p><strong>Munkamódszer:</strong> legalább <strong>10 javítási kör</strong>, minden 2. kör után kép Tamasnak, minden verzió megőrizve. Így együtt alakítjuk, amíg igazi, komplex esőerdő nem lesz belőle.</p>
 <h3>A fotórealizmus felé</h3>
 <p>A pipeline már filmszerű (Cycles/Unreal, PBR anyagok, köd, mélységélesség, színkezelés). A következő szint a geometria: szkennelt fák és növények, részletesebb modellek, sűrűbb növényzet — a beach-surf tanulsága alapján <em>jóval, jóval sűrűbb</em>.</p>
